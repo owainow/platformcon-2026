@@ -193,17 +193,6 @@ Open `copilot-instructions.md` and `mcp.json` to show the audience what makes th
 
 ---
 
-## Step 5: Recording Tips
-
-1. **Pre-test all prompts** — run each scenario at least twice before recording
-2. **Zoom into Copilot chat** — viewers need to read the tool calls and responses
-3. **Narrate the tool calls** — "Notice it's searching across three different ADO projects..."
-4. **Split view briefly** — show the source repo to prove it's real org code
-5. **Have fallback clips** — record each scenario separately in case of issues
-6. **Close unnecessary panels** — keep VS Code clean, just editor + chat
-
----
-
 ## File Structure
 
 ```
@@ -233,11 +222,3 @@ platformcon-demo/
     └── onboarding-guide/              # New developer guide
 ```
 
----
-
-## Cleanup
-
-After the demo recording:
-- ADO projects can remain (useful for future demos)
-- GitHub repos can be made private or deleted
-- No Azure resources are created for this demo
