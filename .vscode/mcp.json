@@ -1,0 +1,29 @@
+{
+  "inputs": [
+    {
+      "id": "ado_org",
+      "type": "promptString",
+      "description": "Azure DevOps organization name (e.g. 'contoso')"
+    }
+  ],
+  "servers": {
+    "ado": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@azure-devops/mcp", "${input:ado_org}"]
+    },
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/"
+    },
+    "backstage": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["C:/Users/owaino/Desktop/platformcon-backstage-mcp/dist/backstage-mcp.mjs"],
+      "env": {
+        "BACKSTAGE_BASE_URL": "http://localhost:7007",
+        "BACKSTAGE_TOKEN": "platformcon-demo-token-2026"
+      }
+    }
+  }
+}
